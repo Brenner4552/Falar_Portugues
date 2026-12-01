@@ -1,4 +1,4 @@
-const CACHE="falar-portugues-v29";
+const CACHE="falar-portugues-v30";
 const ASSETS=["./","./index.html","./manifest.webmanifest"];
 
 self.addEventListener("install",e=>{
